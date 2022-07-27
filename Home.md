@@ -1,4 +1,5 @@
 ## 欢迎来到苦力怕论坛WIKI！
+![ee0ed5e082cb3297](https://user-images.githubusercontent.com/109954283/181230529-07be2500-060c-47a0-88de-3f27aa94be83.png)
 欢迎来到这个完全公开、可自由编辑的Wiki，苦力怕论坛 Wiki。这里致力于收集一切和苦力怕论坛名人、梗、论坛机制等有关的信息。我们欢迎任何人为改善此Wiki作出贡献。<br>
 <br>_注：编辑请使用Markdown语法！_<br>
 
