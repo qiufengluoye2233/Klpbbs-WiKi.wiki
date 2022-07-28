@@ -2,4 +2,4 @@
 **Klpbbs WiKi！**<br>
 **苦力怕论坛维基！**<br>
 _注：编辑请使用Markdown语法！_<br>
-![锁_1658732333746 (1)](https://user-images.githubusercontent.com/109954283/181428451-f5f33bd8-f00c-418e-91a7-01fff7f395c9.svg)安全网站
+<img src="https://img.icons8.com/ios-glyphs/28/000000/github.png"/>使用Github-wiki
