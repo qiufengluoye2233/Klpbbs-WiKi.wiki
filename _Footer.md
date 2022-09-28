@@ -2,5 +2,4 @@
 **Klpbbs WiKi！**<br>
 **苦力怕论坛维基！**<br>
 [<img src="https://img.icons8.com/ios-glyphs/20/000000/github.png"/>](https://www.github.com)使用Github-wiki<br>
-![锁_1658732333746 (1)](https://user-images.githubusercontent.com/109954283/181430089-014a91d5-46ec-4a59-bf90-695074591a9a.svg)安全网站<br>
 建议使用Chrome或Edge来访问Github
